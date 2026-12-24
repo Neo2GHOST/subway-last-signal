@@ -84,7 +84,7 @@ godot --path . -- --autoplay --god --wave=5 --seed=4
 
 - Zombie voices: according to the project source, recordings from [Mixkit](https://mixkit.co/), which stay under Mixkit's own licence
 - Engine: [Godot Engine](https://godotengine.org/) (MIT)
-- No licence has been chosen for the project code yet
+- Project code: [MIT](LICENSE). The MIT licence does not cover the voice recordings in `assets/voice`.
 
 ---
 
