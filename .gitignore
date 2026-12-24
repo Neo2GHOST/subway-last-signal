@@ -1,0 +1,22 @@
+# Godot 4 specific
+.godot/
+.mono/
+*.translation
+*.pck
+
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+
+# Generated content
+shots/
+dist/
+Diagnostics/
+
+# Logs and raw voice downloads (the game only uses the .wavx files)
+*.log
+assets/voice/_src/
